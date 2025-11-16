@@ -1,0 +1,28 @@
+redicoin-oficial/
+├── src/
+│   ├── components/
+│   │   ├── Header.tsx
+│   │   ├── Painel.tsx
+│   │   ├── Reputacao.tsx
+│   │   ├── Sobre.tsx
+│   │   ├── DashboardCard.tsx
+│   │   ├── ReputationChart.tsx
+│   │   ├── ActivityFeed.tsx
+│   │   ├── InfoSection.tsx
+│   │   ├── WalletConnectModal.tsx
+│   │   ├── Toast.tsx
+│   │   ├── StakeModal.tsx
+│   │   ├── TransferModal.tsx
+│   │   ├── AddContactModal.tsx
+│   │   ├── AddressBook.tsx
+│   │   └── icons.tsx
+│   ├── hooks/
+│   │   └── useMockData.ts
+│   ├── index.tsx
+│   ├── App.tsx
+│   └── types.ts
+├── index.html
+├── package.json
+├── vite.config.ts
+├── tsconfig.json
+└── tsconfig.node.json

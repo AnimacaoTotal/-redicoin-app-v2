@@ -1,0 +1,13 @@
+redicoin-oficial/
+├── src/
+│   ├── components/
+│   ├── hooks/
+│   ├── index.tsx
+│   ├── App.tsx
+│   ├── types.ts
+│   └── hooks/useMockData.ts
+├── index.html
+├── package.json
+├── vite.config.ts
+├── tsconfig.json
+└── tsconfig.node.json
